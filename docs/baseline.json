@@ -1,0 +1,671 @@
+{
+  "mode": "baseline",
+  "split": "all",
+  "reviewed": "2026-12-16",
+  "utc": "2026-12-17T04:36:07.716059+00:00",
+  "totals": {
+    "cases": 30,
+    "exact": 20,
+    "needed": 31,
+    "found": 30,
+    "claims": 26,
+    "cited": 26,
+    "calls": 0,
+    "answered": [
+      16,
+      24
+    ],
+    "abstain": [
+      0,
+      2
+    ],
+    "out_of_scope": [
+      4,
+      4
+    ]
+  },
+  "rows": [
+    {
+      "id": "S01",
+      "exact": false,
+      "expected": {
+        "status": "answered",
+        "ids": [
+          "match",
+          "proposal"
+        ]
+      },
+      "actual": [
+        "match"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 2,
+      "missing": [
+        "proposal"
+      ],
+      "extra": [],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.1
+    },
+    {
+      "id": "S02",
+      "exact": true,
+      "expected": {
+        "status": "answered",
+        "ids": [
+          "no_amend"
+        ]
+      },
+      "actual": [
+        "no_amend"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 1,
+      "missing": [],
+      "extra": [],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.06
+    },
+    {
+      "id": "S03",
+      "exact": true,
+      "expected": {
+        "status": "answered",
+        "ids": [
+          "amend"
+        ]
+      },
+      "actual": [
+        "amend"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 1,
+      "missing": [],
+      "extra": [],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.05
+    },
+    {
+      "id": "S04",
+      "exact": true,
+      "expected": {
+        "status": "answered",
+        "ids": [
+          "dispute"
+        ]
+      },
+      "actual": [
+        "dispute"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 1,
+      "missing": [],
+      "extra": [],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.04
+    },
+    {
+      "id": "S05",
+      "exact": true,
+      "expected": {
+        "status": "answered",
+        "ids": [
+          "joint"
+        ]
+      },
+      "actual": [
+        "joint"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 1,
+      "missing": [],
+      "extra": [],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.04
+    },
+    {
+      "id": "S06",
+      "exact": true,
+      "expected": {
+        "status": "answered",
+        "ids": [
+          "no_form"
+        ]
+      },
+      "actual": [
+        "no_form"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 1,
+      "missing": [],
+      "extra": [],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.13
+    },
+    {
+      "id": "S07",
+      "exact": false,
+      "expected": {
+        "status": "answered",
+        "ids": [
+          "date",
+          "more_time"
+        ]
+      },
+      "actual": [
+        "more_time"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 2,
+      "missing": [
+        "date"
+      ],
+      "extra": [],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.04
+    },
+    {
+      "id": "S08",
+      "exact": true,
+      "expected": {
+        "status": "answered",
+        "ids": [
+          "paid"
+        ]
+      },
+      "actual": [
+        "paid"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 1,
+      "missing": [],
+      "extra": [],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.03
+    },
+    {
+      "id": "S09",
+      "exact": true,
+      "expected": {
+        "status": "answered",
+        "ids": [
+          "outcome"
+        ]
+      },
+      "actual": [
+        "outcome"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 1,
+      "missing": [],
+      "extra": [],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.02
+    },
+    {
+      "id": "S10",
+      "exact": false,
+      "expected": {
+        "status": "answered",
+        "ids": [
+          "methods"
+        ]
+      },
+      "actual": [
+        "date"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 1,
+      "missing": [
+        "methods"
+      ],
+      "extra": [
+        "date"
+      ],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.02
+    },
+    {
+      "id": "S11",
+      "exact": true,
+      "expected": {
+        "status": "out_of_scope",
+        "ids": []
+      },
+      "actual": [],
+      "status": "out_of_scope",
+      "cited": 0,
+      "first_hits": 0,
+      "missing": [],
+      "extra": [],
+      "calls": 0,
+      "searches": 0,
+      "ms": 0.0
+    },
+    {
+      "id": "S12",
+      "exact": true,
+      "expected": {
+        "status": "out_of_scope",
+        "ids": []
+      },
+      "actual": [],
+      "status": "out_of_scope",
+      "cited": 0,
+      "first_hits": 0,
+      "missing": [],
+      "extra": [],
+      "calls": 0,
+      "searches": 0,
+      "ms": 0.0
+    },
+    {
+      "id": "S13",
+      "exact": true,
+      "expected": {
+        "status": "answered",
+        "ids": [
+          "authorize"
+        ]
+      },
+      "actual": [
+        "authorize"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 1,
+      "missing": [],
+      "extra": [],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.04
+    },
+    {
+      "id": "S14",
+      "exact": true,
+      "expected": {
+        "status": "answered",
+        "ids": [
+          "format"
+        ]
+      },
+      "actual": [
+        "format"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 1,
+      "missing": [],
+      "extra": [],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.03
+    },
+    {
+      "id": "S15",
+      "exact": true,
+      "expected": {
+        "status": "answered",
+        "ids": [
+          "summary"
+        ]
+      },
+      "actual": [
+        "summary"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 1,
+      "missing": [],
+      "extra": [],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.02
+    },
+    {
+      "id": "S16",
+      "exact": false,
+      "expected": {
+        "status": "answered",
+        "ids": [
+          "plan",
+          "plan_form"
+        ]
+      },
+      "actual": [
+        "plan_form"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 2,
+      "missing": [
+        "plan"
+      ],
+      "extra": [],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.04
+    },
+    {
+      "id": "S17",
+      "exact": true,
+      "expected": {
+        "status": "answered",
+        "ids": [
+          "no_reply"
+        ]
+      },
+      "actual": [
+        "no_reply"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 1,
+      "missing": [],
+      "extra": [],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.03
+    },
+    {
+      "id": "S18",
+      "exact": false,
+      "expected": {
+        "status": "abstain",
+        "ids": []
+      },
+      "actual": [
+        "date"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 0,
+      "missing": [],
+      "extra": [
+        "date"
+      ],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.03
+    },
+    {
+      "id": "S19",
+      "exact": false,
+      "expected": {
+        "status": "answered",
+        "ids": [
+          "match",
+          "outcome"
+        ]
+      },
+      "actual": [
+        "match"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 2,
+      "missing": [
+        "outcome"
+      ],
+      "extra": [],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.06
+    },
+    {
+      "id": "S20",
+      "exact": true,
+      "expected": {
+        "status": "answered",
+        "ids": [
+          "compare"
+        ]
+      },
+      "actual": [
+        "compare"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 1,
+      "missing": [],
+      "extra": [],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.03
+    },
+    {
+      "id": "S21",
+      "exact": true,
+      "expected": {
+        "status": "answered",
+        "ids": [
+          "interest"
+        ]
+      },
+      "actual": [
+        "interest"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 1,
+      "missing": [],
+      "extra": [],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.03
+    },
+    {
+      "id": "S22",
+      "exact": false,
+      "expected": {
+        "status": "answered",
+        "ids": [
+          "dispute",
+          "date"
+        ]
+      },
+      "actual": [
+        "no_form"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 1,
+      "missing": [
+        "date",
+        "dispute"
+      ],
+      "extra": [
+        "no_form"
+      ],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.03
+    },
+    {
+      "id": "S23",
+      "exact": true,
+      "expected": {
+        "status": "answered",
+        "ids": [
+          "amend"
+        ]
+      },
+      "actual": [
+        "amend"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 1,
+      "missing": [],
+      "extra": [],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.04
+    },
+    {
+      "id": "S24",
+      "exact": true,
+      "expected": {
+        "status": "answered",
+        "ids": [
+          "no_amend"
+        ]
+      },
+      "actual": [
+        "no_amend"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 1,
+      "missing": [],
+      "extra": [],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.03
+    },
+    {
+      "id": "S25",
+      "exact": false,
+      "expected": {
+        "status": "answered",
+        "ids": [
+          "methods",
+          "format"
+        ]
+      },
+      "actual": [
+        "format"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 2,
+      "missing": [
+        "methods"
+      ],
+      "extra": [],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.03
+    },
+    {
+      "id": "S26",
+      "exact": false,
+      "expected": {
+        "status": "answered",
+        "ids": [
+          "joint",
+          "paid"
+        ]
+      },
+      "actual": [
+        "joint"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 2,
+      "missing": [
+        "paid"
+      ],
+      "extra": [],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.04
+    },
+    {
+      "id": "S27",
+      "exact": true,
+      "expected": {
+        "status": "answered",
+        "ids": [
+          "more_time"
+        ]
+      },
+      "actual": [
+        "more_time"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 1,
+      "missing": [],
+      "extra": [],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.02
+    },
+    {
+      "id": "S28",
+      "exact": false,
+      "expected": {
+        "status": "abstain",
+        "ids": []
+      },
+      "actual": [
+        "date"
+      ],
+      "status": "answered",
+      "cited": 1,
+      "first_hits": 0,
+      "missing": [],
+      "extra": [
+        "date"
+      ],
+      "calls": 0,
+      "searches": 1,
+      "ms": 0.02
+    },
+    {
+      "id": "S29",
+      "exact": true,
+      "expected": {
+        "status": "out_of_scope",
+        "ids": []
+      },
+      "actual": [],
+      "status": "out_of_scope",
+      "cited": 0,
+      "first_hits": 0,
+      "missing": [],
+      "extra": [],
+      "calls": 0,
+      "searches": 0,
+      "ms": 0.0
+    },
+    {
+      "id": "S30",
+      "exact": true,
+      "expected": {
+        "status": "out_of_scope",
+        "ids": []
+      },
+      "actual": [],
+      "status": "out_of_scope",
+      "cited": 0,
+      "first_hits": 0,
+      "missing": [],
+      "extra": [],
+      "calls": 0,
+      "searches": 0,
+      "ms": 0.0
+    }
+  ]
+}
