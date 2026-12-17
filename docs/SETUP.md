@@ -8,10 +8,10 @@ A Python reference implementation of a notice explainer with constrained retriev
 
 ## Start on a Mac
 
-Unzip the folder and double-click `Start.command`. Alternatively, open Terminal and run the commands below. If the folder has moved, type `cd ` followed by a space, drag the extracted folder into Terminal and press Return.
+Unzip the project and open Terminal. For a ZIP downloaded from GitHub, use the commands below. If the folder name or location differs, type `cd` followed by a space, drag the extracted folder into Terminal and press Return instead of the first command. GitHub browser uploads can lose the executable flag, so use `bash Start.command` to run the Mac launcher directly from Terminal.
 
 ```bash
-cd ~/Downloads/cp2000-lab
+cd ~/Downloads/cp2000-lab-main
 python3 --version
 python3 launch.py
 ```
