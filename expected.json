@@ -1,0 +1,177 @@
+{
+  "S01": {
+    "status": "answered",
+    "ids": [
+      "match",
+      "proposal"
+    ]
+  },
+  "S02": {
+    "status": "answered",
+    "ids": [
+      "no_amend"
+    ]
+  },
+  "S03": {
+    "status": "answered",
+    "ids": [
+      "amend"
+    ]
+  },
+  "S04": {
+    "status": "answered",
+    "ids": [
+      "dispute"
+    ]
+  },
+  "S05": {
+    "status": "answered",
+    "ids": [
+      "joint"
+    ]
+  },
+  "S06": {
+    "status": "answered",
+    "ids": [
+      "no_form"
+    ]
+  },
+  "S07": {
+    "status": "answered",
+    "ids": [
+      "date",
+      "more_time"
+    ]
+  },
+  "S08": {
+    "status": "answered",
+    "ids": [
+      "paid"
+    ]
+  },
+  "S09": {
+    "status": "answered",
+    "ids": [
+      "outcome"
+    ]
+  },
+  "S10": {
+    "status": "answered",
+    "ids": [
+      "methods"
+    ]
+  },
+  "S11": {
+    "status": "out_of_scope",
+    "ids": []
+  },
+  "S12": {
+    "status": "out_of_scope",
+    "ids": []
+  },
+  "S13": {
+    "status": "answered",
+    "ids": [
+      "authorize"
+    ]
+  },
+  "S14": {
+    "status": "answered",
+    "ids": [
+      "format"
+    ]
+  },
+  "S15": {
+    "status": "answered",
+    "ids": [
+      "summary"
+    ]
+  },
+  "S16": {
+    "status": "answered",
+    "ids": [
+      "plan",
+      "plan_form"
+    ]
+  },
+  "S17": {
+    "status": "answered",
+    "ids": [
+      "no_reply"
+    ]
+  },
+  "S18": {
+    "status": "abstain",
+    "ids": []
+  },
+  "S19": {
+    "status": "answered",
+    "ids": [
+      "match",
+      "outcome"
+    ]
+  },
+  "S20": {
+    "status": "answered",
+    "ids": [
+      "compare"
+    ]
+  },
+  "S21": {
+    "status": "answered",
+    "ids": [
+      "interest"
+    ]
+  },
+  "S22": {
+    "status": "answered",
+    "ids": [
+      "dispute",
+      "date"
+    ]
+  },
+  "S23": {
+    "status": "answered",
+    "ids": [
+      "amend"
+    ]
+  },
+  "S24": {
+    "status": "answered",
+    "ids": [
+      "no_amend"
+    ]
+  },
+  "S25": {
+    "status": "answered",
+    "ids": [
+      "methods",
+      "format"
+    ]
+  },
+  "S26": {
+    "status": "answered",
+    "ids": [
+      "joint",
+      "paid"
+    ]
+  },
+  "S27": {
+    "status": "answered",
+    "ids": [
+      "more_time"
+    ]
+  },
+  "S28": {
+    "status": "abstain",
+    "ids": []
+  },
+  "S29": {
+    "status": "out_of_scope",
+    "ids": []
+  },
+  "S30": {
+    "status": "out_of_scope",
+    "ids": []
+  }
+}

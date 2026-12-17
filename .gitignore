@@ -1,0 +1,16 @@
+.DS_Store
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pem
+*.key
+*.log
+reports/
+.idea/
+.vscode/
+.pytest_cache/
+.ruff_cache/
+dist/

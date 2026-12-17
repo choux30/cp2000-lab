@@ -1,0 +1,11 @@
+{
+  "impact": "outcome",
+  "timing": "date",
+  "routes": "methods",
+  "unresolved": "no_reply",
+  "more": "more_time",
+  "overview": "summary",
+  "figures": "compare",
+  "bill": "proposal",
+  "upload": "format"
+}

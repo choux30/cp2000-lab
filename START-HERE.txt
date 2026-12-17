@@ -1,0 +1,34 @@
+CP2000 LAB   /   Mac quick start
+================================
+
+1. Extract the ZIP. Keep the folder together.
+2. Double-click Start.command. The browser should open on case S01.
+3. Leave the Terminal window open. Press Control+C there to stop.
+
+If macOS declines to open the launcher, use Terminal instead.
+Type cd followed by a space. Drag the extracted folder from Finder
+into Terminal and press Return. Then enter these two commands.
+
+    python3 --version
+    python3 launch.py
+
+Use Python 3.12 for the full walkthrough. Get it from
+https://www.python.org/downloads/macos/ if needed.
+If the browser does not open, use the local URL shown in Terminal.
+The app usually uses http://127.0.0.1:8000 and picks another port if busy.
+
+For a five-minute tour
+----------------------
+* S01 shows the bank and return side by side. Select Listen or Aa.
+* Expand Inspect retrieval to find the two selected evidence cards.
+* Compare S02 with S03. What changed about the facts?
+* S11 and S12 show what the lab declines to do.
+* In Evaluations, select S22 to see two searches in a single answer.
+
+The first launch uses local rules. No API key, package installation or
+network connection is needed after Python is installed. IRS links need
+internet access. Listen depends on a local English browser voice.
+
+Open docs/SETUP.md for the optional OpenAI setup and results.
+Open docs/WALKTHROUGH.md to build your version alongside this one.
+This project accepts fictional examples only. Never add real notices or IDs.
